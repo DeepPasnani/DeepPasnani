@@ -9,9 +9,10 @@
 ╚═════╝ ╚══════╝╚══════╝╚═╝  PASNANI
 ```
 
-### Data Engineer · ML Developer · Full-Stack Builder
+### Data Analyst · ML Developer · Full-Stack Learner
 
 [![GitHub](https://img.shields.io/badge/GitHub-DeepPasnani-181717?style=flat-square&logo=github)](https://github.com/DeepPasnani)
+[![LinkedIN](https://img.shields.io/badge/GitHub-DeepPasnani-181717?style=flat-square&logo=github)](https://github.com/DeepPasnani)
 [![Location](https://img.shields.io/badge/📍-Vadodara,_India-4DFFA0?style=flat-square&labelColor=1a1a1a&color=4DFFA0)](https://github.com/DeepPasnani)
 [![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-brightgreen?style=flat-square)](https://github.com/DeepPasnani)
 
@@ -115,10 +116,6 @@ Mapped to the Gopi Sanghani textbook (course code 2150703). Covers: Kruskal · P
 - Generated GD topic materials and PI question sets for company recruitment rounds
 - Managed coding assessment infrastructure using HackerRank DSL
 
-**Data Analyst Candidate — JPMC Corporate Track** · *2024*
-- Portfolio included Stock Volatility Predictor and F1 Driver Style Classifier
-- Completed structured PI preparation with data storytelling and financial analytics focus
-
 ---
 
 ## Certifications
@@ -126,18 +123,19 @@ Mapped to the Gopi Sanghani textbook (course code 2150703). Covers: Kruskal · P
 | Certification | Issuer | Status |
 |---|---|---|
 | Google Data Analytics Professional Certificate | Google / Coursera | ✅ Completed |
-| CS50x — Introduction to Computer Science | Harvard / edX | ✅ Completed |
-| B.E. Computer Engineering | Gujarat University | 🔄 In Progress (2028) |
+| CS50P - CS50 Course of Python | Harvard | ✅ Completed |
+|JPMC - Corporate Data Analyst Program - Job Simulation | Forage / JPMC | ✅ Completed |
+| B.E. Computer Engineering | Gujarat Technological University | 🔄 In Progress (2028) |
 
 ---
 
 ## Currently Studying
 
 ```
-📚  Algorithm Design & Analysis  (2150703 — Darshan Institute)
+📚  Algorithm Design & Analysis 
     ↳ Greedy, Dynamic Programming, Graph algorithms, NP-Completeness
 
-📚  Operating Systems  (2140702)
+📚  Operating Systems  
     ↳ Process concepts, Scheduling, Memory management
 
 📚  Advanced SQL & Database Systems
@@ -162,6 +160,6 @@ Mapped to the Gopi Sanghani textbook (course code 2150703). Covers: Kruskal · P
 
 *"Build things that scale, document things that matter."*
 
-**📍 Vadodara, Gujarat · Open to Data / SWE roles · Graduating 2028**
+**📍 Vadodara, Gujarat · Open to Data roles · Graduating 2028**
 
 </div>
