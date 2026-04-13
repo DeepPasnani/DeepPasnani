@@ -36,23 +36,7 @@ deep = {
 ```
 
 ---
-
 ## Featured Projects
-
-### 🟢 PlacementPro — College Placement Platform
-> Full-stack platform for running campus placement drives at scale
-
-Built to replace fragmented manual workflows with a single system covering all placement rounds. Handles real load — designed for **1000 concurrent students**.
-
-- **Live code execution** via Judge0 (C, Java, Python support)
-- **Real-time leaderboards** and score aggregation
-- **Multi-round support** — Aptitude · Coding · GD & PI
-- **Admin dashboard** for managing students, rounds, and results
-- **HackerRank DSL** formatted question bank (SQL, DSA, OOP)
-
-`React` `Vite` `Node.js` `Express` `PostgreSQL` `Redis` `Docker` `Judge0`
-
----
 
 ### 📈 Stock Volatility Predictor
 > Time-series ML model for predicting market volatility
@@ -71,6 +55,22 @@ Clusters drivers from telemetry and race statistics. Applied ML on rich, real-wo
 `Python` `scikit-learn` `Seaborn` `NumPy`
 
 ---
+
+### 🟢 CampusTrack — College Placement Platform
+> Full-stack platform for running campus placement drives at scale
+
+Built to replace fragmented manual workflows with a single system covering all placement rounds. Handles real load — designed for **1000 concurrent students**.
+
+- **Live code execution** via Judge0 (C, Java, Python support)
+- **Real-time leaderboards** and score aggregation
+- **Multi-round support** — Aptitude · Coding · GD & PI
+- **Admin dashboard** for managing students, rounds, and results
+- **HackerRank DSL** formatted question bank (SQL, DSA, OOP)
+
+`React` `Vite` `Node.js` `Express` `PostgreSQL` `Redis` `Docker` `Judge0`
+
+---
+
 
 ### ⚙️ ADA Algorithm Library (C)
 > C implementations of core Greedy & Dynamic Programming algorithms
